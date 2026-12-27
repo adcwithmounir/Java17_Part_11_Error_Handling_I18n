@@ -39,7 +39,7 @@ All examples are built around the same **streaming-platform project** as the res
 |:-:|---|---|---|:-:|
 | 1 | `Part_11_1_Error_Handling_I18n` | **When things go wrong in Java** | What an exception is, checked and unchecked exceptions, errors, handle or declare, `throw` vs `throws`, unreachable code, what an overriding method may declare, three ways to print an exception, reading a stack trace | ✅ |
 | 2 | `Part_11_2_Error_Handling_I18n` | **The exception classes to know** | The exceptions and errors you meet most often, and who throws them | ✅ |
-| 3 | `Part_11_3_Error_Handling_I18n` | **Catching problems the right way** | `try`, `catch` and `finally`, the order of `catch` blocks, multi-catch | 🔜 |
+| 3 | `Part_11_3_Error_Handling_I18n` | **Catching problems the right way** | `try`, `catch` and `finally`, the order of `catch` blocks, multi-catch | ✅ |
 | 4 | `Part_11_4_Error_Handling_I18n` | **Closing resources automatically** | try-with-resources, `AutoCloseable`, closing order, suppressed exceptions | 🔜 |
 | 5 | `Part_11_5_Error_Handling_I18n` | **Formatting numbers, dates and messages** | Number, date and time patterns, custom text in a format | 🔜 |
 | 6 | `Part_11_6_Error_Handling_I18n` | **Speaking every user's language** | `Locale`, numbers, currencies and dates for each country | 🔜 |
