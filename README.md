@@ -44,7 +44,7 @@ All examples are built around the same **streaming-platform project** as the res
 | 5 | `Part_11_5_Error_Handling_I18n` | **Formatting numbers, dates and messages** | Number, date and time patterns, custom text in a format | ✅ |
 | 6 | `Part_11_6_Error_Handling_I18n` | **Speaking every user's language** | `Locale`, numbers, currencies and dates for each country | ✅ |
 | 7 | `Part_11_7_Error_Handling_I18n` | **Translating an app with resource bundles** | Properties files, how Java finds the right bundle, messages with parameters | ✅ |
-| 8 | NO LABS (see the video) | **Chapter Review & Practice Questions** | Summary, exam essentials and OCP-style practice questions | 🔜 |
+| 8 | NO LABS (see the video) | **Chapter Review & Practice Questions** | Summary, exam essentials and OCP-style practice questions | ✅ |
 
 > ✅ Available · 🔜 Coming soon — the repo is updated as new videos are released.
 
@@ -124,7 +124,7 @@ This repository is **Part 11** of a complete Java SE 17 course. Each part has it
 | 8 | [Functional Programming](https://github.com/adcwithmounir/Java17_Part_8_Functional_Programming) | ✅ |
 | 9 | [Data Structures & Type Safety](https://github.com/adcwithmounir/Java17_Part_9_Data_Structures_Type_Safety) | ✅ |
 | 10 | [Data Processing Pipelines](https://github.com/adcwithmounir/Java17_Part_10_Data_Processing_Pipelines) | ✅ |
-| 11 | [Error Handling & i18n](https://github.com/adcwithmounir/Java17_Part_11_Error_Handling_I18n) | 🚧 |
+| 11 | [Error Handling & i18n](https://github.com/adcwithmounir/Java17_Part_11_Error_Handling_I18n) | ✅ |
 | 12 | Java Module System (JPMS) | 🔜 |
 | 13 | Multithreading & Parallelism | 🔜 |
 | 14 | File & Stream Operations | 🔜 |
