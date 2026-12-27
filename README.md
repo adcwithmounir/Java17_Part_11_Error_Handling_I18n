@@ -43,7 +43,7 @@ All examples are built around the same **streaming-platform project** as the res
 | 4 | `Part_11_4_Error_Handling_I18n` | **Closing resources automatically** | try-with-resources, `AutoCloseable`, closing order, suppressed exceptions | ✅ |
 | 5 | `Part_11_5_Error_Handling_I18n` | **Formatting numbers, dates and messages** | Number, date and time patterns, custom text in a format | ✅ |
 | 6 | `Part_11_6_Error_Handling_I18n` | **Speaking every user's language** | `Locale`, numbers, currencies and dates for each country | ✅ |
-| 7 | `Part_11_7_Error_Handling_I18n` | **Translating an app with resource bundles** | Properties files, how Java finds the right bundle, messages with parameters | 🔜 |
+| 7 | `Part_11_7_Error_Handling_I18n` | **Translating an app with resource bundles** | Properties files, how Java finds the right bundle, messages with parameters | ✅ |
 | 8 | NO LABS (see the video) | **Chapter Review & Practice Questions** | Summary, exam essentials and OCP-style practice questions | 🔜 |
 
 > ✅ Available · 🔜 Coming soon — the repo is updated as new videos are released.
